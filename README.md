@@ -1,19 +1,15 @@
-# AI Prompts
+# AI Resources
 
-A collection of AI prompts organized by task.
+A collection of reusable resources for AI-assisted work, organized by type.
 
-## Categories
+## Sections
 
-- [Coding](prompts/coding/) - programming, debugging, and code review.
-- [Desarrollo de software — Onboarding y comprensión de código](prompts/software-development-onboarding/) - onboarding, navegación de repositorios y comprensión de código.
-- [Writing](prompts/writing/) - drafting, editing, and rewriting.
-- [Research](prompts/research/) - investigating and summarizing topics.
-- [Productivity](prompts/productivity/) - planning, organization, and workflows.
+- [Prompts](prompts/) - prompts organized by task.
+- [Skills](skills/) - reusable AI skills.
+- [Commands](commands/) - reusable commands and workflows.
+- [Plugins](plugins/) - plugins and related configuration.
+- [Agents](agents/) - agent definitions and instructions.
 
-## Adding a prompt
+Add resources to the appropriate section. Keep prompts in `prompts/` and organize them into task-specific subdirectories.
 
-1. Copy [the prompt template](PROMPT_TEMPLATE.md) into the appropriate category.
-2. Give the file a descriptive name, such as `review-code.md`, and fill it in.
-3. Add a new category directory when a task does not fit an existing one.
-
-This repository is public. Do not include secrets, personal information, or confidential material in prompts or examples.
+This repository is public. Do not include secrets, personal information, or confidential material.
