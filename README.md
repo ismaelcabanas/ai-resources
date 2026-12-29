@@ -5,6 +5,7 @@ A collection of AI prompts organized by task.
 ## Categories
 
 - [Coding](prompts/coding/) - programming, debugging, and code review.
+- [Desarrollo de software — Onboarding y comprensión de código](prompts/software-development-onboarding/) - onboarding, navegación de repositorios y comprensión de código.
 - [Writing](prompts/writing/) - drafting, editing, and rewriting.
 - [Research](prompts/research/) - investigating and summarizing topics.
 - [Productivity](prompts/productivity/) - planning, organization, and workflows.
