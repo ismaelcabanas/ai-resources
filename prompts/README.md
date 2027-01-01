@@ -8,7 +8,7 @@ Copy [the prompt template](PROMPT_TEMPLATE.md) when adding a prompt, give the fi
 
 - [Coding](coding/) - programming, debugging, and code review.
 - [Desarrollo de software — Onboarding y comprensión de código](software-development-onboarding/) - onboarding, repository navigation, and understanding existing code.
-- [Proyectos de IA — Casos de negocio y diagnóstico inicial](ai-project-business-cases/) - business cases, baseline definition, and initial diagnosis for AI projects.
+- [Proyectos de IA — De la idea al caso de negocio medible](ai-project-business-cases/) - from an AI project idea to a measurable, reviewed, decision-ready business case.
 - [Writing](writing/) - drafting, editing, and rewriting.
 - [Research](research/) - investigating and summarizing topics.
 - [Productivity](productivity/) - planning, organization, and workflows.

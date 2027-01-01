@@ -1,10 +1,11 @@
-# Proyectos de IA — Casos de negocio y diagnóstico inicial
+# Proyectos de IA — De la idea al caso de negocio medible
 
-Guarda aquí prompts para transformar el relato de un problema de trabajo en una primera ficha de caso de negocio de un proyecto de IA: separar lo que se sabe de lo que se supone, señalar los datos que faltan por medir y preparar la línea base antes de arrancar un piloto.
+Guarda aquí el flujo de prompts que convierte la idea de un proyecto de IA en un caso de negocio medible, revisado y listo para tomar decisiones: partir del relato, redactar la ficha de caso de negocio y diseñar las métricas que dirán si el proyecto avanza, aporta valor y evita empeorar otros resultados.
 
-## Prompts
+## Flujo
 
-- [Caso de negocio de un proyecto de IA en una página](caso-de-negocio-de-un-proyecto-de-ia.md)
+1. [Caso de negocio de un proyecto de IA en una página](caso-de-negocio-de-un-proyecto-de-ia.md) — primera ficha a partir del relato: problema, valor esperado, costes, hipótesis y línea base.
+2. [Indicadores clave de un proyecto de IA](indicadores-clave-de-un-proyecto-de-ia.md) — entrevista de una pregunta en una y diseño de la métrica Estrella Polar con métricas de Valor, Adopción y Guardarraíl.
 
 ## Ejemplos
 
