@@ -7,6 +7,7 @@ Guarda aquí el flujo de prompts que convierte la idea de un proyecto de IA en u
 1. [Caso de negocio de un proyecto de IA en una página](caso-de-negocio-de-un-proyecto-de-ia.md) — primera ficha a partir del relato: problema, valor esperado, costes, hipótesis y línea base.
 2. [Indicadores clave de un proyecto de IA](indicadores-clave-de-un-proyecto-de-ia.md) — entrevista de una pregunta en una y diseño de la métrica Estrella Polar con métricas de Valor, Adopción y Guardarraíl.
 3. [Test del diablo de las métricas](test-del-diablo-de-las-metricas.md) — revisión crítica del paso anterior: vanidad, medibilidad, líneas base, incentivos perversos y familias sin cubrir.
+4. [Árbol de métricas de un proyecto de IA](arbol-de-metricas-de-un-proyecto-de-ia.md) — diseño completo por cinco familias a partir de la ficha: Estrella Polar señalada y métricas de vanidad marcadas.
 
 ## Ejemplos
 
