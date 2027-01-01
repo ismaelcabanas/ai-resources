@@ -9,6 +9,7 @@ Guarda aquí el flujo de prompts que convierte la idea de un proyecto de IA en u
 3. [Test del diablo de las métricas](test-del-diablo-de-las-metricas.md) — revisión crítica del paso anterior: vanidad, medibilidad, líneas base, incentivos perversos y familias sin cubrir.
 4. [Árbol de métricas de un proyecto de IA](arbol-de-metricas-de-un-proyecto-de-ia.md) — diseño completo por cinco familias a partir de la ficha: Estrella Polar señalada y métricas de vanidad marcadas.
 5. [Exportación a JSON del Kit Caso de Negocio IA](exportacion-a-json-del-kit-caso-de-negocio-ia.md) — convierte ficha y métricas en un JSON descargable, sin comentarios y sin datos inventados.
+6. [Riesgos principales de un proyecto de IA](riesgos-principales-de-un-proyecto-de-ia.md) — entrevista y mapa de riesgos en formato causa-evento-consecuencia, con controles y KRIs vinculados a las métricas.
 
 ## Ejemplos
 
