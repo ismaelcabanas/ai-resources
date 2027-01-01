@@ -11,6 +11,7 @@ Guarda aquí el flujo de prompts que convierte la idea de un proyecto de IA en u
 5. [Exportación a JSON del Kit Caso de Negocio IA](exportacion-a-json-del-kit-caso-de-negocio-ia.md) — convierte ficha y métricas en un JSON descargable, sin comentarios y sin datos inventados.
 6. [Riesgos principales de un proyecto de IA](riesgos-principales-de-un-proyecto-de-ia.md) — entrevista y mapa de riesgos en formato causa-evento-consecuencia, con controles y KRIs vinculados a las métricas.
 7. [Revisión sistemática de riesgos de un proyecto de IA](revision-sistematica-de-riesgos-de-un-proyecto-de-ia.md) — recorrido con método del marco completo: 7 dimensiones, proyecto, adopción y riesgos de IA generativa y agentes, con evidencia.
+8. [Pre-morten de un proyecto de IA](pre-morten-de-un-proyecto-de-ia.md) — crónica imaginada del fracaso desde cinco ángulos, convertida en riesgos ordenados por gravedad aparente.
 
 ## Ejemplos
 
