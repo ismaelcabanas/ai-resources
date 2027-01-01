@@ -1,6 +1,6 @@
 # Proyectos de IA — De la idea al caso de negocio medible
 
-Guarda aquí el flujo de prompts que convierte la idea de un proyecto de IA en un caso de negocio medible, revisado y listo para tomar decisiones: partir del relato, redactar la ficha de caso de negocio, diseñar las métricas que dirán si el proyecto avanza, aporta valor y evita empeorar otros resultados, y someterlas a una revisión crítica antes de darlas por buenas.
+Guarda aquí el flujo de prompts que convierte la idea de un proyecto de IA en un caso de negocio medible, revisado y listo para tomar decisiones: partir del relato, redactar la ficha de caso de negocio, diseñar las métricas que dirán si el proyecto avanza, aporta valor y evita empeorar otros resultados, y someterlas a una revisión crítica antes de darlas por buenas. El paso de exportación convierte el resultado del flujo en un JSON descargable y listo para usar.
 
 ## Flujo
 
@@ -8,6 +8,7 @@ Guarda aquí el flujo de prompts que convierte la idea de un proyecto de IA en u
 2. [Indicadores clave de un proyecto de IA](indicadores-clave-de-un-proyecto-de-ia.md) — entrevista de una pregunta en una y diseño de la métrica Estrella Polar con métricas de Valor, Adopción y Guardarraíl.
 3. [Test del diablo de las métricas](test-del-diablo-de-las-metricas.md) — revisión crítica del paso anterior: vanidad, medibilidad, líneas base, incentivos perversos y familias sin cubrir.
 4. [Árbol de métricas de un proyecto de IA](arbol-de-metricas-de-un-proyecto-de-ia.md) — diseño completo por cinco familias a partir de la ficha: Estrella Polar señalada y métricas de vanidad marcadas.
+5. [Exportación a JSON del Kit Caso de Negocio IA](exportacion-a-json-del-kit-caso-de-negocio-ia.md) — convierte ficha y métricas en un JSON descargable, sin comentarios y sin datos inventados.
 
 ## Ejemplos
 
